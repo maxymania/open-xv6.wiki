@@ -1,12 +1,9 @@
 [On x86 architecture, why are...?](http://superuser.com/questions/655121/on-x86-architecture-why-are-there-fewer-bits-for-virtual-address-space-than-phy)
 ![AMD64 Page Table](http://i.stack.imgur.com/sDyyu.png)
 
+[Wikipedia](https://en.wikipedia.org/wiki/X86-64#Virtual_address_space_details)
 
-Canonical form addresses
-Canonical address space implementations (diagrams not to scale)
-Current 48-bit implementation
-56-bit implementation
-64-bit implementation
+![ADDRS](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/AMD64-canonical--48-bit.svg/150px-AMD64-canonical--48-bit.svg.png)
 
 Although virtual addresses are 64 bits wide in 64-bit mode, current implementations (and all chips known to be in the planning stages) do not allow the entire virtual address space of 264 bytes (16 EB) to be used. This would be approximately four billion times the size of virtual address space on 32-bit machines. Most operating systems and applications will not need such a large address space for the foreseeable future, so implementing such wide virtual addresses would simply increase the complexity and cost of address translation with no real benefit. AMD therefore decided that, in the first implementations of the architecture, only the least significant 48 bits of a virtual address would actually be used in address translation (page table lookup).[1](p120)
 
