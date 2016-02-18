@@ -1,0 +1,2 @@
+[On x86 architecture, why are...?](http://superuser.com/questions/655121/on-x86-architecture-why-are-there-fewer-bits-for-virtual-address-space-than-phy)
+![AMD64 Page Table](http://i.stack.imgur.com/sDyyu.png)
